@@ -1,0 +1,4 @@
+Filename,Word Count,Top 5 Words
+sample01.txt,16,"Large(1), language(1), models(1), are(1), transforming(1)"
+sample02.txt,18,"is(2), Artificial(1), intelligence(1), widely(1), used(1)"
+sample03.txt,70,"and(5), of(3), CARLA(2), to(2), Introduction(1)"

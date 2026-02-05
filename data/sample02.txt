@@ -1,0 +1,2 @@
+Artificial intelligence is widely used in finance, healthcare, and robotics.
+Machine learning is a core technology behind AI.
